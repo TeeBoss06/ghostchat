@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="form-card">
+
+        <h1>Create Account</h1>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Username"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Password"
+                required
+            >
+
+            <button class="full-btn" type="submit">
+                Sign Up
+            </button>
+
+        </form>
+
+        <div class="link-text">
+
+            Already have an account?
+
+            <a href="/login">Login</a>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        👻 GhostChat
+    </div>
+
+    <div class="menu" id="menu">
+
+    <a href="/">Home</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/create_group">Create Group</a>
+    <a href="/join_group">Join Group</a>
+    <a href="/logout">Logout</a>
+
+</div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+</nav>
+
+</html>

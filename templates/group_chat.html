@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ group_name }}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="chat-container">
+
+       <div class="chat-header">
+
+    <h2>{{ group_name }}</h2>
+
+    <p>
+        Code: {{ group_code }}
+    </p>
+
+    <br>
+
+    <button onclick="location.reload()">
+        Refresh Messages
+    </button>
+
+</div>
+
+        <div class="chat-box">
+
+            {% for msg in messages %}
+
+                <div class="message-bubble">
+
+                    <small>
+                        {{ msg[0] }}
+                    </small>
+
+                    <p>
+                        {{ msg[1] }}
+                    </p>
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+        <form method="POST" class="chat-form">
+
+            <input
+                type="text"
+                name="message"
+                placeholder="Send anonymous message..."
+                required
+            >
+
+            <button type="submit">
+                Send
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        👻 GhostChat
+    </div>
+
+     <div class="menu" id="menu">
+
+    <a href="/">Home</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/create_group">Create Group</a>
+    <a href="/join_group">Join Group</a>
+    <a href="/logout">Logout</a>
+
+    </div>
+    
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+</nav>
+
+</html>

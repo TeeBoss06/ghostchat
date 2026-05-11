@@ -1,0 +1,284 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:#0f172a;
+    color:white;
+}
+
+/* Animated Background */
+
+.background{
+    position:absolute;
+    width:200%;
+    height:200%;
+    background:
+    radial-gradient(circle, #7c3aed 0%, transparent 30%),
+    radial-gradient(circle, #2563eb 0%, transparent 30%),
+    radial-gradient(circle, #06b6d4 0%, transparent 30%);
+    animation:moveBackground 15s infinite alternate;
+    z-index:-1;
+    opacity:0.4;
+}
+
+@keyframes moveBackground{
+    from{
+        transform:translate(-10%, -10%);
+    }
+
+    to{
+        transform:translate(10%, 10%);
+    }
+}
+
+/* Glassmorphism Card */
+
+.hero-card{
+    width:400px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    text-align:center;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    animation:fadeIn 1s ease;
+}
+
+.hero-card h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero-card p{
+    opacity:0.8;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+}
+
+button{
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:0.3s;
+    background:#7c3aed;
+    color:white;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    opacity:0.9;
+}
+
+.secondary{
+    background:#1e293b;
+}
+
+/* Form Pages */
+
+.form-card{
+    width:400px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    animation:fadeIn 1s ease;
+    margin-top:80px;
+}
+
+.form-card h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    background:rgba(255,255,255,0.1);
+    color:white;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+.full-btn{
+    width:100%;
+}
+
+.link-text{
+    text-align:center;
+    margin-top:15px;
+}
+
+.link-text a{
+    color:#06b6d4;
+    text-decoration:none;
+}
+
+/* Dashboard */
+
+.dashboard-card{
+    width:500px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    text-align:center;
+    margin-top:80px;
+}
+
+.dashboard-card h1{
+    margin-bottom:20px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* CHAT PAGE */
+
+.chat-container{
+    width:500px;
+    height:85vh;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    animation:fadeIn 1s ease;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.chat-header{
+    padding:20px;
+    background:rgba(255,255,255,0.08);
+    text-align:center;
+}
+
+.chat-box{
+    flex:1;
+    padding:20px;
+    overflow-y:auto;
+}
+
+.message-bubble{
+    background:#1e293b;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:15px;
+    animation:fadeIn 0.4s ease;
+}
+
+.message-bubble small{
+    color:#06b6d4;
+    display:block;
+    margin-bottom:5px;
+}
+
+.chat-form{
+    display:flex;
+    padding:20px;
+    gap:10px;
+    background:rgba(255,255,255,0.05);
+}
+
+.chat-form input{
+    flex:1;
+    margin-bottom:0;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#06b6d4;
+}
+
+/* HAMBURGER */
+.hamburger{
+    display:none;
+    font-size:1.8rem;
+    cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .hamburger{
+        display:block;
+    }
+
+    .menu{
+        position:absolute;
+        top:60px;
+        right:0;
+        flex-direction:column;
+        background:rgba(0,0,0,0.8);
+        width:200px;
+        padding:20px;
+        display:none;
+        border-radius:10px;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="dashboard-card">
+
+        <h1>
+            Welcome, {{ username }} 👻
+        </h1>
+
+        <p>
+            Ready to create or join anonymous groups?
+        </p>
+
+        <br>
+
+        <a href="/create_group">
+        <button>Create Group</button>
+    </a>
+
+    <a href="/join_group">
+    <button class="secondary">
+        Join Group
+    </button>
+    </a>
+
+        <br><br>
+
+        <a href="/logout">
+            <button>
+                Logout
+            </button>
+        </a>
+
+    </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        👻 GhostChat
+    </div>
+
+    <div class="menu" id="menu">
+
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/create_group">Create Group</a>
+        <a href="/join_group">Join Group</a>
+        <a href="/logout">Logout</a>
+
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+</nav>
+
+</html>

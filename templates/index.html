@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GhostChat</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="hero-card">
+
+        <h1>GhostChat 👻</h1>
+
+        <p>
+            Anonymous group conversations for schools,
+            friends and communities.
+        </p>
+
+        <div class="buttons">
+
+            <a href="/signup">
+                <button>Sign Up</button>
+            </a>
+
+            <a href="/login">
+                <button class="secondary">
+                    Login
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        👻 GhostChat
+    </div>
+
+    <div class="menu" id="menu">
+
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/create_group">Create Group</a>
+        <a href="/join_group">Join Group</a>
+        <a href="/logout">Logout</a>
+
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+</nav>
+
+</html>

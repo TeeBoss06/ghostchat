@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Group</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="form-card">
+
+        <h1>Create Group 👻</h1>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="group_name"
+                placeholder="Group Name"
+                required
+            >
+
+            <button class="full-btn" type="submit">
+                Create Group
+            </button>
+
+        </form>
+
+    </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        👻 GhostChat
+    </div>
+
+    <div class="menu" id="menu">
+
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/create_group">Create Group</a>
+        <a href="/join_group">Join Group</a>
+        <a href="/logout">Logout</a>
+
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+</nav>
+
+</html>
